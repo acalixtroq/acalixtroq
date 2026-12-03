@@ -1,15 +1,20 @@
-### Hola, soy Alberto Calixtro 👋
+## Hola, soy Alberto Calixtro 👋
 
-**Data Analyst** enfocado en transformar datos crudos en decisiones de negocio mediante modelado financiero (P&L), análisis de retención, experimentación A/B y visualización ejecutiva.
+**Data Analyst** con trasfondo en entornos regulados y gestión de bases de datos masivas. Transformo datos crudos en decisiones de negocio mediante modelado financiero (P&L), análisis de retención, experimentación A/B y visualización ejecutiva.
 
-- 🔍 **Enfoque:** Calidad y gobernanza de datos, análisis de embudos/cohortes y validación estadística de hipótesis.
-- 🛠️ **Stack Técnico:** Python (`Pandas`, `NumPy`, `Statsmodels`, `Seaborn`), SQL (`PostgreSQL`), Tableau Public, R y Excel.
-- 📊 **Portafolio Interactivo:** [Tableau Public](https://public.tableau.com/app/profile/alberto.c.6756/) · **Contacto:** [LinkedIn](https://www.linkedin.com/in/tu-usuario/)
+### 🛠️ Stack Técnico
 
-### Proyectos Destacados:
+| Área | Herramientas y Librerías |
+| :--- | :--- |
+| **Análisis y Estadística** | Python (`Pandas`, `NumPy`, `Statsmodels`, `SciPy`), R |
+| **Bases de Datos** | SQL (`PostgreSQL` — CTEs, Window Functions, Cohortes) |
+| **BI y Visualización** | Tableau Public, `Matplotlib`, `Seaborn`, Excel Avanzado |
+| **Flujo de Trabajo** | Git, GitHub, Jupyter Notebooks, Google Colab |
 
-  - **RappiPlus**: Auditoría de 25,100 transacciones; modelado de estado de resultados ($9.49M en ingresos, 60.1% margen bruto, $2.84M ganancia neta); identificación de fuga del 13.29% en el checkout mediante PostgreSQL; evaluación de test A/B sobre 10,000 usuarios ($p = 0.4161$) y dashboard interactivo en Tableau.
-    
-  - **Movilidad Urbana**: Procesamiento e integración relacional de +1,004,000 registros de tráfico en 387 ciudades con indicadores macroeconómicos OCDE, identificando brechas críticas de infraestructura en LATAM (ej. Bogotá con 1,141 min de retraso promedio).
+### 📌 Enfoque y Perfil
+- **Especialidad:** Calidad y gobernanza de datos, análisis de embudos de conversión, segmentación conductual y validación estadística de hipótesis.
+- **Idiomas:** Español (Nativo) · Inglés (Profesional — lectura técnica y comunicación).
+- **Portafolio y Contacto:** [Tableau Public](https://public.tableau.com/app/profile/alberto.calixtro) · [LinkedIn](https://www.linkedin.com/in/alberto-d-c/)
 
-  - **ConnectaTel**: Limpieza y segmentación de 4,000 perfiles y 40,000 eventos de consumo, aislando 109 power users mediante análisis IQR que sostienen la rentabilidad del plan Premium (35.1% de la cartera).
+---
+👇 **Casos de estudio destacados** *(haz clic en cada repositorio para ver la documentación completa, el notebook en Colab y los dashboards interactivos)*:
