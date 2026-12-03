@@ -8,7 +8,7 @@
 | :--- | :--- |
 | **Análisis y Estadística** | Python (`Pandas`, `NumPy`, `Statsmodels`, `SciPy`), R |
 | **Bases de Datos** | SQL (`PostgreSQL` — CTEs, Window Functions, Cohortes) |
-| **BI y Visualización** | Tableau Public, `Matplotlib`, `Seaborn`, Excel Avanzado |
+| **BI y Visualización** | Tableau Public, Power BI, `Matplotlib`, `Seaborn`, Excel Avanzado |
 | **Flujo de Trabajo** | Git, GitHub, Jupyter Notebooks, Google Colab |
 
 ### 📌 Enfoque y Perfil
