@@ -14,7 +14,7 @@
 ### 📌 Enfoque y Perfil
 - **Especialidad:** Calidad y gobernanza de datos, análisis de embudos de conversión, segmentación conductual y validación estadística de hipótesis.
 - **Idiomas:** Español (Nativo) · Inglés (Profesional — lectura técnica y comunicación).
-- **Portafolio y Contacto:** [Tableau Public](https://public.tableau.com/app/profile/alberto.calixtro) · [LinkedIn](https://www.linkedin.com/in/alberto-d-c/)
+- **Portafolio y Contacto:** [Tableau Public](https://public.tableau.com/app/profile/alberto.c.6756) · [LinkedIn](https://www.linkedin.com/in/alberto-d-c/)
 
 ---
 👇 **Casos de estudio destacados** *(haz clic en cada repositorio para ver la documentación completa, el notebook en Colab y los dashboards interactivos)*:
