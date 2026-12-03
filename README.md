@@ -6,7 +6,7 @@
 - 🛠️ **Stack Técnico:** Python (`Pandas`, `NumPy`, `Statsmodels`, `Seaborn`), SQL (`PostgreSQL`), Tableau Public, R y Excel.
 - 📊 **Portafolio Interactivo:** [Tableau Public](https://public.tableau.com/app/profile/alberto.calixtro) · **Contacto:** [LinkedIn](https://www.linkedin.com/in/tu-usuario/)
 
-### Proyectos académicos realizados:
+### Proyectos Destacados:
 
   - **RappiPlus**: Auditoría de 25,100 transacciones; modelado de estado de resultados ($9.49M en ingresos, 60.1% margen bruto, $2.84M ganancia neta); identificación de fuga del 13.29% en el checkout mediante PostgreSQL; evaluación de test A/B sobre 10,000 usuarios ($p = 0.4161$) y dashboard interactivo en Tableau.
     
