@@ -4,7 +4,7 @@
 
 - 🔍 **Enfoque:** Calidad y gobernanza de datos, análisis de embudos/cohortes y validación estadística de hipótesis.
 - 🛠️ **Stack Técnico:** Python (`Pandas`, `NumPy`, `Statsmodels`, `Seaborn`), SQL (`PostgreSQL`), Tableau Public, R y Excel.
-- 📊 **Portafolio Interactivo:** [Tableau Public](https://public.tableau.com/app/profile/alberto.calixtro) · **Contacto:** [LinkedIn](https://www.linkedin.com/in/tu-usuario/)
+- 📊 **Portafolio Interactivo:** [Tableau Public](https://public.tableau.com/app/profile/alberto.c.6756/) · **Contacto:** [LinkedIn](https://www.linkedin.com/in/tu-usuario/)
 
 ### Proyectos Destacados:
 
