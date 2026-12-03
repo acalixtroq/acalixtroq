@@ -4,7 +4,7 @@
 
 ### 🛠️ Stack Técnico
 
-| Área | Herramientas y Librerías |
+| ÁREA | HERRAMIENTAS Y LIBRERÍAS |
 | :--- | :--- |
 | **Análisis y Estadística** | Python (`Pandas`, `NumPy`, `Statsmodels`, `SciPy`), R |
 | **Bases de Datos** | SQL (`PostgreSQL` — CTEs, Window Functions, Cohortes) |
