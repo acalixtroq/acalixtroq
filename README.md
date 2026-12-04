@@ -13,7 +13,7 @@
 
 ### 📌 Enfoque y Perfil
 - **Especialidad:** Calidad y gobernanza de datos, análisis de embudos de conversión, segmentación conductual y validación estadística de hipótesis.
-- **Idiomas:** Español (Nativo) · Inglés (Profesional B2).
+- **Idiomas:** Español · Inglés (Profesional B2).
 - **Portafolio y Contacto:** [Tableau Public](https://public.tableau.com/app/profile/alberto.c.6756) · [LinkedIn](https://www.linkedin.com/in/alberto-d-c/)
 
 ---
